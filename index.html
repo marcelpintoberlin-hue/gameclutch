@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameClutch — Puzzle games by MP Tech DE</title>
+<meta name="description" content="Mobile games for Android: Arrow Maze, WonderMemory and WonderDoku. By Tech DE.">
+<link rel="icon" href="img/logo.png">
+<style>
+  :root { --bg1: #2a1f6e; --bg2: #0b0f2e; --bg3: #060820; --gold: #ffc85c; --ice: #9fe4ff; --text: #f4f1ff; --dim: #b3b4d9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text);
+         background: radial-gradient(circle at 50% 0%, var(--bg1), var(--bg2) 55%, var(--bg3)); }
+  main { max-width: 520px; margin: 0 auto; padding: 28px 18px 40px; text-align: center; }
+  .logo { width: 112px; height: 112px; border-radius: 50%; box-shadow: 0 0 40px rgba(176,108,255,.45); }
+  h1 { margin: 12px 0 4px; font-size: 1.7rem; letter-spacing: .5px; }
+  .sub { margin: 0 0 24px; color: var(--dim); }
+  .game { display: flex; align-items: center; gap: 14px; text-align: left; padding: 14px; margin: 12px 0; border-radius: 20px;
+          background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); }
+  .game img { width: 72px; height: 72px; border-radius: 18px; flex: none; }
+  .game h2 { margin: 0 0 3px; font-size: 1.08rem; }
+  .game p { margin: 0 0 9px; color: var(--dim); font-size: .9rem; line-height: 1.35; }
+  .btn { display: inline-block; padding: 9px 16px; border-radius: 999px; font-weight: 700; text-decoration: none; color: #0b0f2e;
+         background: linear-gradient(#ffd27a, #ff9f43); }
+  footer { margin-top: 28px; font-size: .85rem; color: var(--dim); }
+  footer a { color: var(--ice); }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="img/logo.png" alt="GameClutch logo">
+  <h1>GameClutch</h1>
+  <p class="sub">The games from our videos — play them on Android.</p>
+
+  <!-- Install links carry a Google Play referrer (UTM) so Play Console / Firebase can attribute installs to TikTok. -->
+  <div class="game">
+    <img src="img/arrowmaze.png" alt="">
+    <div><h2>Arrow Maze</h2><p>Launch every arrow out of the maze — but only when its path is clear.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=de.mptech.cometdrift&referrer=utm_source%3Dtiktok%26utm_medium%3Dprofile_page%26utm_campaign%3Dgameclutch%26utm_content%3Darrowmaze">Get it on Google Play</a></div>
+  </div>
+  <div class="game">
+    <img src="img/wondermemory.png" alt="">
+    <div><h2>WonderMemory</h2><p>Flip the magic cards and find every pair. How good is your memory?</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=de.mptech.wondermemory&referrer=utm_source%3Dtiktok%26utm_medium%3Dprofile_page%26utm_campaign%3Dgameclutch%26utm_content%3Dwondermemory">Get it on Google Play</a></div>
+  </div>
+  <div class="game">
+    <img src="img/wonderdoku.png" alt="">
+    <div><h2>WonderDoku</h2><p>Queens logic puzzles: one per row, column and region — and none may touch.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=de.mptech.wonderdoku&referrer=utm_source%3Dtiktok%26utm_medium%3Dprofile_page%26utm_campaign%3Dgameclutch%26utm_content%3Dwonderdoku">Get it on Google Play</a></div>
+  </div>
+
+  <footer>GameClutch — games by Tech DE · <a href="legal/">Impressum &amp; Datenschutz</a></footer>
+</main>
+</body>
+</html>
